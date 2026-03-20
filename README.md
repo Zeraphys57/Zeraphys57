@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Zeraphys57
 - 👀 I’m interested in Coding, Photography, Gaming, Basketball
-- 🌱 I’m currently learning Python
+- 🌱 I’m currently Devloping Tumbuh AI SAAS Start-Up
 - 💞️ I’m looking to collaborate on some project
 - 📫 How to reach me on instageam --> @bryanjacquellino
 
