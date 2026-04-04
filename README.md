@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @Zeraphys57
-- 👀 I’m interested in Coding, Photography, Gaming, Basketball
+- 👀 I’m interested in Code, Photography, Gaming, and AI
 - 🌱 I’m currently Devloping Tumbuh AI SAAS Start-Up
-- 💞️ I’m looking to collaborate on some project
-- 📫 How to reach me on instageam --> @bryanjacquellino
+- 📫 How to reach me on instgram --> @bryanjacquellino
 
 <!---
 Zeraphys57/Zeraphys57 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
