@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Zeraphys57
 - 👀 I’m interested in Code, Photography, Gaming, and AI
-- 🌱 I’m currently Devloping Tumbuh AI SAAS Start-Up
+- 🌱 I’m currently Devloping Shelfie SAAS Start-Up
 - 📫 How to reach me on instgram --> @bryanjacquellino
 
 <!---
