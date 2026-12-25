@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @Zeraphys57
+- 👋 Hi, I’m Bryan Jacquellino
 - 👀 I’m interested in Code, Photography, Gaming, and AI
-- 🌱 I’m currently Devloping Shelfie SAAS Start-Up
+- 🌱 I’m currently Devloping Shelfie 3D Studio
 - 📫 How to reach me on instgram --> @bryanjacquellino
 
 <!---
