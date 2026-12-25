@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Bryan Jacquellino
 - 👀 I’m interested in Code, Photography, Gaming, and AI
-- 🌱 I’m currently Devloping Shelfie 3D Studio
+- 🌱 I’m currently Devloping 3D Studio Engine
 - 📫 How to reach me on instgram --> @bryanjacquellino
 
 <!---
